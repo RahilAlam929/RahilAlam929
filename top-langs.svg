@@ -13,8 +13,8 @@
   <rect x="271" y="95" width="30" height="8" fill="#e34c26"/>
   <rect x="301" y="95" width="12" height="8" fill="#3178c6"/>
   <rect x="313" y="95" width="6" height="8" fill="#663399"/>
-  <rect x="319" y="95" width="5" height="8" fill="#f1e05a"/>
-  <rect x="324" y="95" width="5" height="8" fill="#c6538c"/>
+  <rect x="319" y="95" width="6" height="8" fill="#f1e05a"/>
+  <rect x="325" y="95" width="5" height="8" fill="#c6538c"/>
 
   <!-- Legend -->
   <circle cx="25" cy="124" r="5" fill="#3572A5"/>
