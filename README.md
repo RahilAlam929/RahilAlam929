@@ -27,15 +27,6 @@
  [mycelium](https://github.com/mycelium-labs/mycelium) | Python reliability and safety framework — contributed a Contributor Code of Conduct and community documentation |
 ---
 
-## Engineering Focus
-
-Areas I actively work in and explore:
-
-Full-Stack Engineering · Backend Systems · REST API Design · AI/ML Pipelines · Static Analysis · Code Intelligence · GitHub Automation · CI/CD · Security Fundamentals · Open Source
-
-
-
----
 
 ## Connect
 
