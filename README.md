@@ -1,24 +1,4 @@
 
-# Hi, I'm MD Rahil
-
-**Software Engineer · AI/ML Enthusiast · Open-Source Contributor**
-
-I build practical software systems at the intersection of **backend engineering, AI/ML, developer tooling, and automation**.
-
-Currently focused on building reliable full-stack products, intelligent developer tools, ML pipelines, and open-source projects.
-
----
-
-## What I Build
-
-- Developer tools for code intelligence and static analysis
-- ML systems for real-world classification problems
-- Full-stack products using Next.js and FastAPI
-- Backend services and REST APIs
-- CI/CD and GitHub automation workflows
-- Open-source tools and infrastructure
-
----
 
 ## Featured Projects
 
