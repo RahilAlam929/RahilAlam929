@@ -6,9 +6,9 @@
 |---|---|
  [TENVOR](https://github.com/RahilAlam929/tenvor) | TENVOR is an AI-powered code intelligence platform that helps developers understand codebases through code graphs, dependency analysis, and impact analysis.
 | [DevAnalyzeX](https://github.com/RahilAlam929/DevAnalyzeX) | Developer platform for code quality, security analysis, and repository intelligence. |
-| [LLM-Reasoning-Fault-Analyzer] (https://github.com/RahilAlam929/LLM-Reasoning-Fault-Analyzer) |A research-oriented MVP for analyzing reasoning and implementation faults in LLM-generated code.. |
+| [LLM-Reasoning-Fault-Analyzer](https://github.com/RahilAlam929/LLM-Reasoning-Fault-Analyzer) |A research-oriented MVP for analyzing reasoning and implementation faults in LLM-generated code.. |
 | [StudentOS](https://github.com/RahilAlam929/StudentOs) | Platform for academic tracking, projects, internships, and career planning. |
-| [tenvor-prompt-LLM(https://github.com/RahilAlam929/tenvor-prompt-LLM) |. |
+| [tenvor-prompt-LLM](https://github.com/RahilAlam929/tenvor-prompt-LLM) |. |
 | [RuntimeLens](https://github.com/RahilAlam929/RuntimeLens) | Developer tool for project exploration and automated code review. |
 | [repo-health-action](https://github.com/RahilAlam929/repo-health-action) | GitHub Action for repository health analysis and quality scoring. |
 ---
